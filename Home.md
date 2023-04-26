@@ -9,5 +9,6 @@ Welcome to the TCP_OIDC_TEAM_2023_1 wiki!
 # 기획서
 
 # 멤버
+- [이형진](https://github.com/Lee-Hyeong-Jin)
 
 # 레퍼런스
