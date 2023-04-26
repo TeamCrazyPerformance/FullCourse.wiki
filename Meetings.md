@@ -1,1 +1,13 @@
 ## 회의록
+
+***
+# 회의록
+- [회의록 #1](https://github.com/junnie082/Quoridor/wiki/Dev-Diary-%231)
+# 기획서
+- [Quoridor Pseudo Code](https://github.com/junnie082/Quoridor/wiki/Quoridor-Pseudo-Code)
+
+# 멤버
+
+# 레퍼런스
+- [참고 게임](https://github.com/junnie082/Quoridor/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EC%B0%B8%EA%B3%A0) 
+- [강화학습](https://github.com/junnie082/Quoridor/wiki/강화학습)
