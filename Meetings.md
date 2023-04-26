@@ -7,7 +7,6 @@ Welcome to the TCP_OIDC_TEAM_2023_1 wiki!
 # 회의록
 - [회의록 #1]
 # 기획서
-- [Quoridor Pseudo Code]
 
 # 멤버
 
