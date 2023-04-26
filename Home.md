@@ -1,1 +1,13 @@
 Welcome to the TCP_OIDC_TEAM_2023_1 wiki!
+
+[OIDC 공모전](https://www.oidc.co.kr/) <br>
+[관광데이터 활용 공모전](http://www.2023tourapi.com/)
+
+***
+# 회의록
+- [회의록 #1]
+# 기획서
+
+# 멤버
+
+# 레퍼런스
