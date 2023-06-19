@@ -5,7 +5,8 @@ Welcome to the TCP_OIDC_TEAM_2023_1 wiki!
 
 ***
 # 회의록
-- [회의록 #1]
+- [회의록 #1](https://github.com/TeamCrazyPerformance/TCP_OIDC_TEAM_2023_1/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%231)
+
 # 기획서
 
 # 멤버
